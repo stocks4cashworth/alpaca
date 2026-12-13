@@ -1,6 +1,7 @@
 /**
  * Updates the "Main" sheet with portfolio summary, positions, and combined open orders.
  */
+
 function updateSheet() {
   initializeCredentials(); 
   var ss = SpreadsheetApp.getActiveSpreadsheet(); 

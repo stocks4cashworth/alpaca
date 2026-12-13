@@ -23,35 +23,42 @@ function onOpen() {
 
   ui.createMenu('🚀 Alpaca Tools')
       .addItem('📊 Update Portfolio Now', 'updateSheet')
+      
       .addSeparator()
       .addItem('📥 Submit Order', 'submitOrder')
+
       .addSeparator()
       .addItem('🚫 Cancel Order (c12)', 'cancelOrderFromSheet')
       .addItem('🚫 Cancel all orders for ticker (f4)','cancelOrdersByTicker')
+
       .addSeparator()
       .addItem('🚨 Close Position (D4 Ticker)', 'closePositionFromSheet')
-      .addItem('🚨 protect Longs', 'protectRemainingShares')
+      .addItem('🚨 protect Longs5', 'protectRemainingShares5')
+      .addItem('🚨 protect Longs2', 'protectRemainingShares2')
       .addItem('🚨 protect Shorts', 'protectShortPositions')
       
-           .addSeparator()
-      .addItem('retrieve filled orders','updatefilledSheet' )
+      .addSeparator()
+      .addItem('📂 retrieve filled orders','updatefilledSheet' )
       .addItem('📂 Refresh Open Orders Tab', 'updateOpenOrdersSheet') // Add this line
       .addSeparator()
       .addItem('EoD', 'createEODSummary')
+     
       .addSeparator()
-     .addItem('Import New CSVs', 'importLatestCsvs')
-    .addItem('Clear Processed File Log', 'clearProcessedLog')
+      .addItem('Import New CSVs', 'importLatestCsvs')
+      .addItem('Clear Processed File Log', 'clearProcessedLog')
     
-    .addSeparator()
+ 
+
+      .addSeparator()
       .addItem('🔐 Setup API Keys', 'promptForApiKeys')
       .addItem('🧪 Switch to Paper Trading', 'usePaperTrading')
       .addItem('💰 Switch to Live Trading', 'useLiveTrading')
 
-    .addSeparator()
-    .addItem('📂 List All Watchlists', 'listAllWatchlists')
-    .addItem('📥 Load Watchlist Symbols', 'promptAndUpdateWatchlist')
+    
+ 
 
-     
+
+
     .addToUi();
 
 
@@ -88,8 +95,10 @@ function onOpen() {
     cell.setDataValidation(rule);
   }
  
+ 
  updateSheet() ,
-createEODSummary()
+ createEODSummary()
+
 
   // If keys are missing, prompt immediately
   if (!ALPAC_API_KEY_ID || !ALPAC_API_SECRET_KEY) {
