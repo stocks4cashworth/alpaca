@@ -39,6 +39,10 @@ function onOpen() {
       .addSeparator()
       .addItem('EoD', 'createEODSummary')
       .addSeparator()
+     .addItem('Import New CSVs', 'importLatestCsvs')
+    .addItem('Clear Processed File Log', 'clearProcessedLog')
+    
+    .addSeparator()
       .addItem('🔐 Setup API Keys', 'promptForApiKeys')
       .addItem('🧪 Switch to Paper Trading', 'usePaperTrading')
       .addItem('💰 Switch to Live Trading', 'useLiveTrading')
@@ -47,9 +51,7 @@ function onOpen() {
     .addItem('📂 List All Watchlists', 'listAllWatchlists')
     .addItem('📥 Load Watchlist Symbols', 'promptAndUpdateWatchlist')
 
-     .addSeparator()
-     .addItem('Import New CSVs', 'importLatestCsvs')
-    .addItem('Clear Processed File Log', 'clearProcessedLog')
+     
     .addToUi();
 
 
