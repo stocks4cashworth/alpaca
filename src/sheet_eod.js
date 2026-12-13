@@ -7,7 +7,7 @@ function createEODSummary() {
   
   // Create the sheet if it doesn't exist
   if (!summarySheet) {
-    summarySheet = ss.insertSheet("EOD Summary");
+    summarySheet = ss.insertSheet("EOD");
     var headers = ["Date", "Portfolio Value", "Cash", "Unrealized PL", "Top Holding", "Total Positions"];
     summarySheet.getRange(1, 1, 1, headers.length).setValues([headers]).setFontWeight("bold");
   }
