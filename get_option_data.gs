@@ -9,8 +9,7 @@ function getAlpacaOptions() {
 
   if (!ticker) return;
 
-  const apiKey = "PKY5JN04MODLJ577J0XG";
-  const apiSecret = "jhbCwzcDcMQ3XLDv3m1cdPInnZl4uwAfGmQf1oeW";
+  
   const headers = { "APCA-API-KEY-ID": apiKey, "APCA-API-SECRET-KEY": apiSecret };
 
   // Clear area: A5 to O (15 columns wide)

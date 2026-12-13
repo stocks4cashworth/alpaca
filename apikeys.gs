@@ -32,7 +32,7 @@ function onOpen() {
       .addItem('🚨 Close Position (D4 Ticker)', 'closePositionFromSheet')
       .addItem('🚨 protect Longs', 'protectRemainingShares')
       .addItem('🚨 protect Shorts', 'protectShortPositions')
-      protectShortPositions
+      
            .addSeparator()
       .addItem('retrieve filled orders','updatefilledSheet' )
       .addItem('📂 Refresh Open Orders Tab', 'updateOpenOrdersSheet') // Add this line
@@ -46,6 +46,10 @@ function onOpen() {
     .addSeparator()
     .addItem('📂 List All Watchlists', 'listAllWatchlists')
     .addItem('📥 Load Watchlist Symbols', 'promptAndUpdateWatchlist')
+
+     .addSeparator()
+     .addItem('Import New CSVs', 'importLatestCsvs')
+    .addItem('Clear Processed File Log', 'clearProcessedLog')
     .addToUi();
 
 
@@ -82,7 +86,8 @@ function onOpen() {
     cell.setDataValidation(rule);
   }
  
-
+ updateSheet() ,
+createEODSummary()
 
   // If keys are missing, prompt immediately
   if (!ALPAC_API_KEY_ID || !ALPAC_API_SECRET_KEY) {
