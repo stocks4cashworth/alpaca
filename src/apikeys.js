@@ -29,7 +29,7 @@ function onOpen() {
 
       .addSeparator()
       .addItem('🚫 Cancel Order (c12)', 'cancelOrderFromSheet')
-      .addItem('🚫 Cancel all orders for ticker (f4)','cancelOrdersByTicker')
+      .addItem('🚫 Cancel all orders for ticker (d4)','cancelOrdersByTicker')
 
       .addSeparator()
       .addItem('🚨 Close Position (D4 Ticker)', 'closePositionFromSheet')
