@@ -1,0 +1,27 @@
+cd C:\Users\charl\Documents\GitHub\alpaca
+
+clasp pull
+	pulls from scripts to local file
+
+
+cd C:\Users\charl\Documents\GitHub\alpaca
+mkdir configs -Force
+
+@'
+{
+  "scriptId": "1Z3vZggvWoyVg0AR4W0pONJ8mwteGvBPLSwEnAUZabIJUCYH250TAr_9k",
+  "rootDir": "./src"
+}
+'@ | Set-Content .\configs\live.json
+
+@'
+{
+  "scriptId": "1xyqjEqYH-fBR7vjicczWGcFRs3_xQ-OmslpJcrZPbTe4lcDCKy3Ia09X",
+  "rootDir": "./src"
+}
+'@ | Set-Content .\configs\ira.json
+
+
+
+clasp push --project .\configs\live.json
+clasp push --project .\configs\ira.json
