@@ -1,3 +1,7 @@
 .clasprc.json
 .clasp.json
 configs/*.json
+
+ira.json
+
+live.json
