@@ -96,7 +96,7 @@ function onOpen() {
   }
  
  
- updateSheet() ,
+ updateSheet() ;
  createEODSummary()
 
 

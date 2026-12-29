@@ -116,7 +116,7 @@ function fetchAlpacaBitcoinData() {
   sheet.autoResizeColumns(1, 6);
 
   SpreadsheetApp.getActiveSpreadsheet().toast(`Loaded ${rows.length} daily bars for ${SYMBOL}.`, "Alpaca Feed", 4);
-  fetchCoinbaseBitcoinData();
+  
 }
 
 
