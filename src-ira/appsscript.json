@@ -1,0 +1,32 @@
+{
+  "timeZone": "America/New_York",
+  "dependencies": {
+  },
+  "webapp": {
+    "access": "MYSELF",
+    "executeAs": "USER_DEPLOYING"
+  },
+  "exceptionLogging": "STACKDRIVER",
+  "runtimeVersion": "V8",
+  "sheets": {
+    "macros": [{
+      "menuName": "orderFromSheet",
+      "functionName": "orderFromSheet",
+      "defaultShortcut": "Ctrl+Alt+Shift+1"
+    }, {
+      "menuName": "updateSheet",
+      "functionName": "updateSheet",
+      "defaultShortcut": "Ctrl+Alt+Shift+3"
+    }, {
+      "menuName": "cancelOrderFromSheet",
+      "functionName": "cancelOrderFromSheet"
+    }, {
+      "menuName": "OCOorderFromSheet",
+      "functionName": "OCOorderFromSheet"
+    }, {
+      "menuName": "submitOrder",
+      "functionName": "submitOrder",
+      "defaultShortcut": "Ctrl+Alt+Shift+1"
+    }]
+  }
+}

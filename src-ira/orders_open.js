@@ -52,4 +52,5 @@ function updateOpenOrdersSheet() {
     openOrdersSheet.getRange(2, 1, openOrderData.length, headers.length).setValues(openOrderData);
     openOrdersSheet.autoResizeColumns(1, headers.length);
   }
+
 }

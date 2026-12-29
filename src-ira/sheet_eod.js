@@ -7,7 +7,7 @@ function createEODSummary() {
   
   // Create the sheet if it doesn't exist
   if (!summarySheet) {
-    summarySheet = ss.insertSheet("EOD Summary");
+    summarySheet = ss.insertSheet("EOD");
     var headers = ["Date", "Portfolio Value", "Cash", "Unrealized PL", "Top Holding", "Total Positions"];
     summarySheet.getRange(1, 1, 1, headers.length).setValues([headers]).setFontWeight("bold");
   }
@@ -50,6 +50,6 @@ function createEODSummary() {
   
   // Format columns
   var lastRow = summarySheet.getLastRow();
-  summarySheet.getRange(lastRow, 2, 1, 3).setNumberFormat("$#,##0.00");
+  //summarySheet.getRange(lastRow, 2, 1, 3).setNumberFormat("$#,##0.00");
   summarySheet.autoResizeColumns(1, 6);
 }
