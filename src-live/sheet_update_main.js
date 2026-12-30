@@ -1,7 +1,6 @@
 /**
  * Updates the "Main" sheet with portfolio summary, positions, and combined open orders.
  */
-
 function updateSheet() {
   initializeCredentials(); 
   var ss = SpreadsheetApp.getActiveSpreadsheet(); 
@@ -128,4 +127,7 @@ function updateSheet() {
     sheet.getRange(14, 10, outputRows.length, 1).setNumberFormat("$#,##0.00"); // Column J Buy Price formatting
     sheet.getRange(14, 13, outputRows.length, 1).setNumberFormat("@");         // Column M text layout for combined leg strings
   }
+
+  // 5. Status Update: Write 'sheet updated' in A2 and clear B2
+  sheet.getRange("b1:B2").setValues([["sheet updated"],['']]);
 }

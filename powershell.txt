@@ -1,27 +1,47 @@
 cd C:\Users\charl\Documents\GitHub\alpaca
 
-clasp pull
+clasp pull --project .\live.json
 	pulls from scripts to local file
 
 
 cd C:\Users\charl\Documents\GitHub\alpaca
-mkdir configs -Force
+mkdir src-live -Force
 
 @'
 {
   "scriptId": "1Z3vZggvWoyVg0AR4W0pONJ8mwteGvBPLSwEnAUZabIJUCYH250TAr_9k",
   "rootDir": "./src"
 }
-'@ | Set-Content .\configs\live.json
+'@ | Set-Content .\src-live\live.json
 
 @'
 {
   "scriptId": "1xyqjEqYH-fBR7vjicczWGcFRs3_xQ-OmslpJcrZPbTe4lcDCKy3Ia09X",
   "rootDir": "./src"
 }
-'@ | Set-Content .\configs\ira.json
+'@ | Set-Content .\src-ira\ira.json
 
 
 
-clasp push --project .\configs\live.json
-clasp push --project .\configs\ira.json
+ clasp push --project .\ira.json
+
+
+Rename-Item -Path .\gitignore.txt -NewName .gitignore
+
+copy-Item -Path .\src-live\* -Destination .\src-ira\ -Force
+
+
+
+@"
+{
+  "scriptId": "YOUR_IRA_SCRIPT_ID",
+  "rootDir": "../src-ira"
+}
+"@ | Set-Content -Path .\configs\live.json -Encoding UTF8
+
+
+[System.IO.File]::WriteAllText("$PWD\src-ira\.clasp.json", '{"scriptId":"YOUR_IRA_SCRIPT_ID","rootDir":"."}')
+[System.IO.File]::WriteAllText("$PWD\src\.clasp.json", '{"scriptId":"YOUR_LIVE_SCRIPT_ID","rootDir":"."}')
+Remove-Item .\configs -Recurse -Force
+
+

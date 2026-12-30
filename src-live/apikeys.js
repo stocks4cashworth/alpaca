@@ -25,7 +25,9 @@ function onOpen() {
       .addItem('📊 Update Portfolio Now', 'updateSheet')
       
       .addSeparator()
+      .addItem('query price (d4)','queryTickerPrice')
       .addItem('📥 Submit Order', 'submitOrder')
+      .addItem('RTA',' processHedgeyeRtaEmails')
 
       .addSeparator()
       .addItem('🚫 Cancel Order (c12)', 'cancelOrderFromSheet')
@@ -33,9 +35,7 @@ function onOpen() {
 
       .addSeparator()
       .addItem('🚨 Close Position (D4 Ticker)', 'closePositionFromSheet')
-      .addItem('🚨 protect Longs5', 'protectRemainingShares5')
-      .addItem('🚨 protect Longs2', 'protectRemainingShares2')
-      .addItem('🚨 protect Shorts', 'protectShortPositions')
+  
       
       .addSeparator()
       .addItem('📂 retrieve filled orders','updatefilledSheet' )
@@ -44,7 +44,7 @@ function onOpen() {
       .addItem('EoD', 'createEODSummary')
      
       .addSeparator()
-      .addItem('Import New CSVs', 'importLatestCsvs')
+      .addItem('Import New MFR csvs', 'importLatestCsvs')
       .addItem('Clear Processed File Log', 'clearProcessedLog')
     
  
